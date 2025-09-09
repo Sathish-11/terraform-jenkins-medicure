@@ -1,0 +1,14 @@
+# Terraform files to ignore
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+
+# SSH keys (never push your private key!)
+*.pem
+*.key
+*.rsa
+id_rsa
+id_rsa.pub
+
